@@ -18,7 +18,7 @@ sum makes and models and compare them to eachother in a loop\
 ![Number_of_Vehicles.png](images/Number_of_Vehicles.png)
 
 **Question 2:** Do counties with higher income have more EVs?\
-**Answer for Question 2:** Yes, higher income areas will have more electric vehicles as they tend to cost more money upfront.\
+**Answer for Question 2:** Yes, higher-income areas will have more electric vehicles as they tend to cost more money upfront.\
 **Justification/Proof of Concept for Question 2:** The dataset assigns each EV with the country it’s located in, we can find out which counties have the highest numbers of EVs and then use another source of data to find out which counties have the highest income levels. Then by comparing the two sets of data, we can see if there is any correlation between the number of EVs in a county and the level of income the county has.
 
 sum number of county entries to get a number of EVs per county then compare to income in counties\
@@ -29,9 +29,36 @@ sum number of county entries to get a number of EVs per county then compare to i
 **Answer for Question 3:** We’ve speculated that 75% of EVs are eligible for CAFV rebates.\
 **Justification/Proof of Concept for Question 3:** The dataset contains a datapoint called “Clean Alternative Fuel Vehicle (CAFV) Eligibility” which tells us if an EV is eligible for CAFV rebates or not. Because every EV in the dataset includes the “Clean Alternative Fuel Vehicle (CAFV) Eligibility” datapoint, we can calculate and find the percentage of EVs that are CAFV eligible.
 
+
+New (More complex questions)
+Question 1: Is there a statistically significant difference in the average electric range of Battery Electric Vehicles and Plug-in Hybrid Electric Vehicles?
+
+Answer for Question 1: Yes, I expect BEVs to have a significantly higher average electric range than PHEVs because BEVs rely entirely on electric power, while PHEVs typically have smaller batteries and also use gasoline.
+
+Justification/Proof of Concept for Question 1: The dataset contains the electric range and vehicle type for each registered EV. We can separate the vehicles into BEV and PHEV groups, calculate the average electric range for each group, and perform an independent two-sample t-test to determine whether the difference in average range is statistically significant.
+
+solving method:
+independent 2-sample t-test
+Output/visualization: A box plot comparing the electric ranges of BEVs and PHEVs, with the mean range of each group displayed.
+   
+
 Sum eligibility and divide by total\
 **Output/visualization:** a percentage or a pie chart
 ![Pie_Chart.png](images/Pie_Chart.png)
+
+Question 2: Does the number of registered EVs differ by county?
+Answer: Counties with larger populations may have more registered electric vehicles. This question tests whether the number of registered EVs is significantly different across counties using only the Electric Vehicle Population dataset.
+Justification / Proof of Concept
+The dataset includes county information and records of registered electric vehicles. By counting the number of EVs in each county, we can compare EV registrations across counties without needing another dataset.
+
+chi-square goodness-of-fit test
+ top 5 richest counties by median household income
+ Rank	County	Median household income
+1	King County	$124,746
+2	Snohomish County	$111,246
+3	Kitsap County	$104,158
+4	Pierce County	$99,564
+5	Clark County	$97,536
 
 
 **Results:**
