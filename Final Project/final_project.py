@@ -318,7 +318,6 @@ if __name__ == "__main__":
     # for ui purposes
     print(line)
 
-    # Add code here to call functions written to answer the other two questions
     # Answer Question 2: Compare BEV and PHEV electric ranges
     compare_ev_ranges(EVPD_DataFrame)
 
