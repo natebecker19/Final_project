@@ -50,7 +50,7 @@ Selected Questions
 **Results:**
 
 Prior to printing output text or graphs for the three questions, the program will print a preview of the EV population\
-dataset in a DataFrame form as seen below:\
+dataset in a DataFrame form as seen below:
 <pre>
   ------------------------------------------------------------------------------------------------------------------
 Electric Vehicle Population Data dataset in the DataFrame form:
@@ -72,7 +72,7 @@ Electric Vehicle Population Data dataset in the DataFrame form:
 </pre>
 
 **Question 1:**\
-The program when calculating the plot for Question 1 prints the following text when running:\
+The program when calculating the plot for Question 1 prints the following text when running:
 <pre>
   
 Question 1: Which model and make of EV is the most popular?
@@ -96,7 +96,7 @@ The program also outputs this graph:\
 ![Question1_Graph.png](images/Question1_Graph.png)
 
 **Question 2:**\
-The program when calculating the plot for Question 2 prints the following text when running:\
+The program when calculating the plot for Question 2 prints the following text when running:
 <pre>
   
 Question 2: BEV vs PHEV Electric Range
@@ -116,7 +116,7 @@ The program also outputs this graph:\
 ![Question_2_Graph.png](images/Question_2_Graph.png)
 
 **Question 3:**\
-The program when calculating the plot for Question 3 prints the following text when running:\
+The program when calculating the plot for Question 3 prints the following text when running:
 <pre>
   
 Question 3: EV Registrations by County
