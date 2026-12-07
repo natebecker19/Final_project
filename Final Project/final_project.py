@@ -60,6 +60,8 @@ def most_popular_vehicles (dataframe, n = 10):
     # for ui purposes
     line = "-" * 114
     print(line)
+    print("\nQuestion 1: Which model and make of EV is the most popular?")
+    print(line)
     # prints the top n most popular cars list while hiding the index
     print(f"Top {n} most popular electric vehicles:")
     print(most_popular_electric_vehicles.to_string(index = False))
@@ -172,7 +174,7 @@ def compare_ev_ranges(dataframe):
 
     # Print the results
     print("\nQuestion 2: BEV vs PHEV Electric Range")
-    print("-" * 60)
+    print("-" * 114)
     print(f"Number of BEVs: {len(bev_ranges)}")
     print(f"Number of PHEVs: {len(phev_ranges)}")
     print(f"Average BEV range: {bev_mean:.2f} miles")
@@ -255,7 +257,7 @@ def analyze_ev_counties(dataframe):
 
     # Print the results
     print("\nQuestion 3: EV Registrations by County")
-    print("-" * 60)
+    print("-" * 114)
     print("EV registrations by county:")
     print(county_counts.to_string())
 
