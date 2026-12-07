@@ -392,9 +392,18 @@ The program also outputs this graph:\
 ![Question_3_Graph.png](images/Question_3_Graph.png)
 
 
-**Conclusions:**\
+**Conclusions:**
+
+**Question 1:**\
 As predicted, the most popular Electric Vehicle make in the state of Washington is a Tesla vehicle,\
 with the Tesla Model Y as the most popular model of Tesla vehicles.
+
+**Question 2:**\
+BEVs have a much larger range than PHEVs, which aligns with the prediction that the range of BEVs is greater than the range of PHEVs.
+
+**Question 3:**\
+The conclusion that the number of EVs varies between counties and that counties with larger populations have more registered EVs matches\
+the prediction made for this question.
 
 **Actions to be completed:**
 tbd
