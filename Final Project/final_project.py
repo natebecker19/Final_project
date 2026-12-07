@@ -181,3 +181,5 @@ if __name__ == "__main__":
 
     # for ui purposes
     print(line)
+
+    # Add code here to call functions written to answer the other two questions
