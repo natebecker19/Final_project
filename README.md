@@ -16,7 +16,7 @@ Selected Questions
 sum makes and models and compare them to eachother in a loop\
 **Output/visualization:** list of top three most popular models and most popular makers of EVs
 ![Number_of_Vehicles.png](images/Number_of_Vehicles.png)
-
+![Question1_Graph.png](images/Question1_Graph.png)
 **Question 2:** Do counties with higher income have more EVs?\
 **Answer for Question 2:** Yes, higher-income areas will have more electric vehicles as they tend to cost more money upfront.\
 **Justification/Proof of Concept for Question 2:** The dataset assigns each EV with the country it’s located in, we can find out which counties have the highest numbers of EVs and then use another source of data to find out which counties have the highest income levels. Then by comparing the two sets of data, we can see if there is any correlation between the number of EVs in a county and the level of income the county has.
