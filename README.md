@@ -396,17 +396,17 @@ The program also outputs this graph:\
 
 **Question 1:**\
 As predicted, the most popular Electric Vehicle make in the state of Washington is a Tesla vehicle,\
-with the Tesla Model Y as the most popular model of Tesla vehicles.
+with the Tesla Model Y as the most popular model of Tesla vehicles. This extreme drop-off in the number of cars after the first two Tesla cars shows just how much of the EV market is dominated by Tesla.
 
 **Question 2:**\
 BEVs have a much larger range than PHEVs, which aligns with the prediction that the range of BEVs is greater than the range of PHEVs.
 
 **Question 3:**\
-The conclusion that the number of EVs varies between counties and that counties with larger populations have more registered EVs matches\
-the prediction made for this question.
+The null hypothesis used for this test being rejected indicates that the number of EVs varies between counties and that counties with larger populations have more registered EVs, matching the prediction made for this question. This shows that the higher upfront cost but lower long-term cost appeals more to the richer counties and is more out of reach for lower-income counties
 
-**Actions to be completed:**
-tbd
-
+**Individual reflection**
+Nate Becker
+  The coding process for this project seemed fairly straightforward, just applying concepts we learned through the semester such as t-tests and the goodness-of-fit chi-square test. The results from our code didn't surprise me too much as Tesla is by far the biggest name and it makes sense that richer areas would have more EVs as they are often more luxury cars. I did, however, learn about the different types of electric vehicles and that certain EVs are eligible for tax exemption from the data set. If I had to do this project again, I would try and find more interesting questions to ask about the data set that could help me in everyday life, but I struggled to come up with those questions for this data set.
+  I do feel like I learned a lot and my coding skills improved a lot from this course as when I came into this class I only really understood simple loops and if-else statements. This final project also helped us to work more efficiently in smaller groups as our group was only two people compared to the typical 3 or 4 for this project. Overall, this class and project helped me to improve my overall coding skills, even though we only focused on Python, and gave me experience working with and analysing large data sets.
 **References/Source files:**
-N/A
+(https://catalog.data.gov/dataset/electric-vehicle-population-data?from_hint=eyJzb3J0IjoicG9wdWxhcml0eSJ9) 
