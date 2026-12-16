@@ -404,9 +404,13 @@ BEVs have a much larger range than PHEVs, which aligns with the prediction that 
 **Question 3:**\
 The null hypothesis used for this test being rejected indicates that the number of EVs varies between counties and that counties with larger populations have more registered EVs, matching the prediction made for this question. This shows that the higher upfront cost but lower long-term cost appeals more to the richer counties and is more out of reach for lower-income counties
 
-**Individual reflection**
-Nate Becker
+**Individual reflection:**\
+Nate Becker:\
   The coding process for this project seemed fairly straightforward, just applying concepts we learned through the semester such as t-tests and the goodness-of-fit chi-square test. The results from our code didn't surprise me too much as Tesla is by far the biggest name and it makes sense that richer areas would have more EVs as they are often more luxury cars. I did, however, learn about the different types of electric vehicles and that certain EVs are eligible for tax exemption from the data set. If I had to do this project again, I would try and find more interesting questions to ask about the data set that could help me in everyday life, but I struggled to come up with those questions for this data set.
   I do feel like I learned a lot and my coding skills improved a lot from this course as when I came into this class I only really understood simple loops and if-else statements. This final project also helped us to work more efficiently in smaller groups as our group was only two people compared to the typical 3 or 4 for this project. Overall, this class and project helped me to improve my overall coding skills, even though we only focused on Python, and gave me experience working with and analysing large data sets.
+  
+Allen Solano-Rodriguez:\
+  The process was for the most part pretty straightforward, with the vagueness of what dataset to choose and which questions are the right ones to ask being make made the process somewhat more challenging. The results aren't really surprising, Tesla is the most well known EV manufacturer in America, BEVs have larger batteries than PHEVs which in turn means longer range while on battery, and counties with more wealthy people tend to have more EVs and those wealthier people are more willing to buy one. It was interesting learning about what type of EVs exist and what pros and cons they have, I also didn't know how many car brands outside of Tesla make EVs. If I had to do this again I probably would've tried to see if there was a better way to analyze the dataset with more interesting questions. I feel like my coding skills have improved, and my understanding of statistics has also been greatly expanded. I'm still struggling with time management and procrastination but I've been able to improve my abilities to minimize these issues whenever possible. It's nice seeing the final product (the program) work and produce its own meaningful data after all the effort that was put into it.
+  
 **References/Source files:**
 (https://catalog.data.gov/dataset/electric-vehicle-population-data?from_hint=eyJzb3J0IjoicG9wdWxhcml0eSJ9) 
